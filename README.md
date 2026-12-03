@@ -1,9 +1,8 @@
 # 0xAuto Docs
 
-Windows kernel exploitation, heap internals, ROP chains, and vulnerability research.
+I go by 00xAuto. I write about Windows kernel exploitation, heap internals, ROP chains, and vulnerability research. OSCP+ certified. Grandmaster on HackTheBox.
 
-OSCP+ · HackTheBox Grandmaster · 217+ machines owned.
+Currently focused on Windows kernel vulnerability research and exploit development, pool exploitation, driver abuse, and privilege escalation in general. I also enjoy binary analysis, and general linux Binx challenges. I got some malware analysis background.
 
-Focused on: kernel vuln research, exploit dev, pool exploitation, driver abuse, LPE.
+I write detailed writeups on everything I learn by hand. I avoid using AI when writing blogs. As for the tools on github, the readme are AI. 
 
-> All writeups are hand-written. No AI.
