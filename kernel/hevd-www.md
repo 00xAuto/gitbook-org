@@ -328,10 +328,4 @@ giving our process SYSTEM-level privileges and spawning an interactive NT AUTHOR
 
 <img width="1083" height="573" alt="image" src="https://github.com/user-attachments/assets/229e8a4f-0b89-435a-8dfe-757e247e808f" />
 
-> **Note:** `EPROCESS+0x4b8` is an `EX_FAST_REF` structure — the low 4 bits of the value are used
-> internally as a reference count, not part of the pointer. A raw copy works in practice because
-> the reference count is small and the kernel accepts the slightly dirty value. A cleaner approach
-> (used in shellcode-based token steals) masks those bits off first: `token & ~0xF`.
-
-
 That's all for this time. You can reach out in anyway and I will try my best to help. 
