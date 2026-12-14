@@ -1,4 +1,4 @@
-# Reversing and analyzing TagWND to EoP - CVE-2019-1732
+# Reversing and analyzing TagWND to EoP - CVE-2021-1732
 
 Before we start :
 
