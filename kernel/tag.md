@@ -429,7 +429,7 @@ ffffcc8d`366a0bb8  00000000`00000000
 
 So if we wanted to find the desktop heap base, we will first obviously need to find the address of tagWND.
 
-The way to do this is using an interesting API function called "HMValidateHandle" located in user32.dll. The main purpose and use of this function in our case is because if we pass This function is called in the user32.dll function called "IsMenu" shown below on the 1909 build :
+The way to do this is using an interesting API function called HMValidateHandle, located in user32.dll. The main purpose of this function, for our case, is that it allows us to easily obtain the kernel-mode address of the tagWND structure corresponding to a given window handle. This function is called internally by the user32.dll function IsMenu, as shown below (1909 build):
 
 <img width="1327" height="702" alt="image" src="https://github.com/user-attachments/assets/cc19e953-d410-4503-b5af-cb400784bc70" />
 
@@ -437,7 +437,7 @@ If we inspect the current version of user32.dll on Windows 11 26H2, we will see 
 
 <img width="1222" height="646" alt="image" src="https://github.com/user-attachments/assets/1b88bf86-9b58-4eb5-8212-02eaeb8efd9b" />
 
-We see that It first calls "HMValidateHandleWithDescriptor", which does a 
+We see that It first calls "HMValidateHandleWithDescriptor", which does the same thing as a `HMValidateHandle`. HMValidateHandle takes the expected object type directly as a single byte (bType), whereas HMValidateHandleWithDescriptor extracts the object type and validation flags from a packed DWORD descriptor.
 
 Let's now go back to the screenshot in the beginning :
 
