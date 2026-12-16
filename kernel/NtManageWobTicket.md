@@ -1,4 +1,4 @@
-# NtManageWobTicket
+# NtManageWobTicket (WOB)
 
 
 ```cpp
