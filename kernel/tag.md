@@ -225,7 +225,7 @@ We see that it's quite small and contains a syscall. This is what preforms the r
 
 From now on, I will be reversing the Windows 10 (1909 build) drivers required for this analysis, then we will compare later with the current versions of the driver.
 
-## 0x01.3 Debugging
+### 0x01.3 Debugging
 
 We already talked about the CreateWindowExA function above and the struct, we can now construct the minimal program shown below to finally start debugging :
 
