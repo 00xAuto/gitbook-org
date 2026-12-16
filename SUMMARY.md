@@ -2,6 +2,10 @@
 
 * [Home](README.md)
 
+## Windows Internals Research
+
+* [WOB (Work-On-Behalf Investigation)](kernel/wob.md)
+
 ## Browser Exploitation
 
 * [CVE-2019-0567 Part 1 : Type confusion](browser/cve20190567.md)
