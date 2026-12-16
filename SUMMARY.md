@@ -5,6 +5,7 @@
 ## Windows Internals Research
 
 * [WOB (Work-On-Behalf Investigation)](kernel/wob.md)
+* [Undocumeted API : NtManageWobTicket](kernel/NtManageWobTicket.md)
 
 ## Browser Exploitation
 
