@@ -2,8 +2,6 @@
 
 ## 0x00. Background
 
-In this blog, I will be mainly studying an undocumented feature called WOB. Which is a native API system call introduced in an older version of windows 11 26H1 to manage WOB (Work On Behalf) tickets. Although some information is documented here [ergrelet/windiff](https://github.com/ergrelet/windiff/blob/master/docs/windows11-base-version-diffs/05-25H2-to-26H1.md), there is no documentation of the parameters of this native API at all other than just theoretical stuff.  
-
 In this blog, I will be investigating a largely undocumented Windows kernel mechanism known as Work-On-Behalf (WOB), with a particular focus on its associated native API, NtManageWobTicket (which will be our "entry point"). This system call was identified in Windows 11 26H1, as shown in the version comparison available here [ergrelet/windiff](https://github.com/ergrelet/windiff/blob/master/docs/windows11-base-version-diffs/05-25H2-to-26H1.md). Although its existence has been documented, little public information is available regarding its parameters, internal implementation, or the underlying WOB mechanism. Throughout this research, we will reverse engineer the relevant Windows kernel routines to understand how WOB tickets are constructed, resolved, and consumed, as well as how Work-On-Behalf relationships interact with thread scheduling, Quality of Service (QoS), and resource accounting within the Windows kernel.
 
 The API "`NtManageWobTicket`" resides in ntdll.dll, with a syscall that leads to ntoskrnl.exe.
