@@ -24,3 +24,14 @@ int64_t NtManageWobTicket(
 	_DWORD *a4 // NULL or an address
 );
 ```
+
+Yarden Shafir's input :
+
+```cpp
+NTSTATUS NtManageWobTicket(
+	_WOB_INFORMATION_CLASS WobInfoClass,
+	PVOID WobInformation,
+	ULONG WobInformationLength,
+	ULONG *ReturnedBytes
+);
+```
