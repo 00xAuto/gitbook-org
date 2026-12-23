@@ -212,7 +212,7 @@ In this chapter I will reversing appid.sys (as an example to demonstrate CFG) as
 The AppID Driver (`appid.sys`) is a Windows kernel-mode minifilter driver that identifies applications and enforces software restriction policies like AppLocker alongside the user-mode `AppIDSvc` service. Relying on the Filter Manager (`fltmgr.sys`), it intercepts process creation and image loads to verify cryptographic hashes, digital signatures, and file paths via its `\Device\AppID` IOCTL interface before allowing execution. Because it runs in kernel mode and exposes an IOCTL attack surface, it has also been targeted in local privilege escalation exploits such as the one we will cover later in this chapter.
 
 ***Note I may refer to kCFG here as CFG, where kCFG is kernel mode CFG*** 
-## 0x04.1 Reversing appid as of CVE-2024-21338
+### 0x04.1 Reversing appid as of CVE-2024-21338
 
 Knowing that the vulnerability resides at IOCTL : 0x22A018u, we will need to find the DeviceIoControl dispatch function which will have all the possible IOCTL that can be called.
 We already know that vulnerable code block is in `AppHashComputeImageHashInternal`. If we write the path, we would say the from IOCTL 0x22A018, we can access `AipSmartHashImageFile`, which then leads to `AppHashComputeFileHashesInternal`, then finally `AppHashComputeImageHashInternal` which will contain the call to CFG with the user input in `rax`.
@@ -245,7 +245,7 @@ Which will finally contain the call to the CFG, being called `_guard_dispatch_ic
 
 From the CFG chapter above, we know that this call leads to a jump to rax, where rax is the register that up to this point will hold the input data of the user.
 
-## 0x04.2 Constructing the poc
+### 0x04.2 Constructing the poc
 
 Let's now construct a sample poc, showing that our input can be reached to this call, which will show a blue screen. We will also try to confirm if `LoadLibraryAStub` passes the check here instead of blue screening for the purposes of this blog. The main goal of this blog is to show and demonstrate CFG rather then develop a poc that leads to LPE, so I will not be providing the code in this blog. 
 
@@ -339,7 +339,7 @@ If we were to start doing ROP here, it will be executed. We will need to create 
 <img width="1101" height="483" alt="image" src="https://github.com/user-attachments/assets/242acdde-be62-4fea-93fb-b35dfb8665db" />
 
 
-## 0x04.3 Reversing appid as of 26H2
+### 0x04.3 Reversing appid as of 26H2
 
 Since we already know where to look, we will see that everything is almost the same apart from one thing :
 
@@ -903,7 +903,7 @@ callable:24279 exported:243 interesting:14
 
 <img width="653" height="352" alt="image" src="https://github.com/user-attachments/assets/0d3918b9-8abe-4cb6-b7f7-921a2ce27b5a" />
 
-## List of allowed functions for the 26H2 update (you can also find for all the other versions and build. I will only include kernel32, kernelbase and ntdll) :
+### List of allowed functions for the 26H2 update (you can also find for all the other versions and build. I will only include kernel32, kernelbase and ntdll) :
 
 ```powershell
 PS C:\Users\admin\Desktop> .\harness.exe
