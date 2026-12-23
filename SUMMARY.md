@@ -5,8 +5,12 @@
 ## Windows Internals Research
 
 * [WOB (Work-On-Behalf) Investigation](kernel/wob.md)
-* [Undocumeted API : NtManageWobTicket](kernel/NtManageWobTicket.md)
+* [CFI Mitigations: Can we find valid function calls ?](kernel/cfi.md)
 
+## Undocumented Functions/Information
+
+* [NtManageWobTicket](kernel/NtManageWobTicket.md)
+* [CFG Valid functions for 26H2]
 ## Browser Exploitation
 
 * [CVE-2019-0567 Part 1 : Type confusion](browser/cve20190567.md)
