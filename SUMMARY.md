@@ -11,6 +11,7 @@
 
 * [NtManageWobTicket](kernel/NtManageWobTicket.md)
 * [CFG Valid functions for 26H2](kernel/builds.md)
+  
 ## Browser Exploitation
 
 * [CVE-2019-0567 Part 1 : Type confusion](browser/cve20190567.md)
