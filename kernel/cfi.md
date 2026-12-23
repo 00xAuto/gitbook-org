@@ -740,8 +740,9 @@ Now out of all the named callable functions, we flag the ones that are actually 
 
 #### The result
 
-So from ntdll, kernel32, and kernelbase combined, we start with roughly 6,000 gfids entries. After filtering by metadata, only about 1,162 remain as callable. Of those, only 87 are actually exported with names. And out of those 87, only 16 match dangerous API patterns. 8 `LoadLibrary` variants and 8 `Zw` syscall stubs. Nice!
+So from ntdll, kernel32, and kernelbase combined, we start with roughly 6,000 gfids entries. After filtering by metadata, only about 1,162 remain as callable. Of those, only 87 are actually exported with names. And out of those 87, only 16 match dangerous API patterns. 8 `LoadLibrary` variants and 8 `Zw` syscall stubs. 
 
+Not to mention that it can find all cfg valid functions for all windows builds whatever they were! Meaning that if you drop the binary, and specify the target driver/file, you will get all possible functions that are allowed to be called by CFG. 
 
 ### How does the code actually work though ?
 
