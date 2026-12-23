@@ -1,5 +1,9 @@
 
+
+
 Valid CFG calls on Windows 11 26H2 :
+
+**NOTE : You can use the binary to find them in different windows builds (which will have different results, listing for all windows builds here is not necessary).**
 
 ```powershell
 PS C:\Users\admin\Desktop> .\harness.exe
