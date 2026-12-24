@@ -1003,6 +1003,82 @@ callable:1355 exported:81 interesting:8
 
 <img width="1025" height="562" alt="image" src="https://github.com/user-attachments/assets/5de9626d-2015-4f96-acaa-683254dfefb1" />
 
+### Windows 11 22H2 : 
+
+<img width="1148" height="898" alt="image" src="https://github.com/user-attachments/assets/23805950-e615-492e-8a65-daa97054c6bd" />
+
+```powershell
+PS C:\Users\n00b\Desktop> .\harness.exe
+
+[ntdll.dll]
+  0x0002A150 LdrLoadDll
+  0x0007D780 LdrQueryImageFileExecutionOptionsEx
+  0x00084220 LdrGetProcedureAddress
+  0x00086990 WinSqmIsOptedIn
+  0x000890C0 RtlDebugPrintTimes
+  0x0009E340 RtlUnhandledExceptionFilter
+  0x0009E910 NtdllDefWindowProc_A
+  0x0009E920 NtdllDefWindowProc_W
+  0x0009E9D0 NtdllDialogWndProc_A
+  0x0009E9E0 NtdllDialogWndProc_W
+  0x0009ECE0 ZwCallbackReturn
+  0x0009EF60 ZwQueryInformationProcess
+  0x0009F0A0 ZwQueryVirtualMemory
+  0x0009F140 ZwMapViewOfSection
+  0x0009F2A0 ZwOpenFile
+  0x0009F320 ZwOpenSection
+  0x0009F3E0 ZwQueryAttributesFile
+  0x0009F580 ZwCreateSection
+  0x0009FE50 ZwCallEnclave
+  0x000A0090 ZwContinueEx
+  0x000A0B70 ZwGetCurrentProcessorNumber
+  0x000A0B90 ZwGetCurrentProcessorNumberEx
+  0x000A2630 ZwTestAlert
+  0x000A29D0 RtlInterlockedPopEntrySList
+  0x000A3B70 RtlRaiseExceptionForReturnAddressHijack
+  0x000A49E0 _setjmpex
+  0x000D64E0 LdrAppxHandleIntegrityFailure
+  0x000D8080 DbgUiRemoteBreakin
+  0x000E1DA0 RtlCommitDebugInfo
+  0x000E2780 RtlSetProcessDebugInformation
+  0x000E2EF0 RtlpQueryProcessDebugInformationRemote
+  0x000E76B0 WerReportExceptionWorker
+  0x000F0E80 RtlMapSecurityErrorToNtStatus
+  0x0010EDF0 RtlRaiseStatus
+  0x0012F010 RtlAllocateMemoryBlockLookaside
+  0x0012F0F0 RtlAllocateMemoryZone
+  0x0012F150 RtlFreeMemoryBlockLookaside
+
+[kernel32.dll]
+  0x00004D40 BaseSetLastNTError
+  0x00014090 LoadLibraryExW <--
+  0x00018350 LoadLibraryExA <--
+  0x00018EE0 LoadLibraryW <--
+  0x000195C0 LoadLibraryA <--
+  0x00019980 BaseIsAppcompatInfrastructureDisabledWorker
+
+[kernelbase.dll]
+  0x000227E0 LoadLibraryExA <--
+  0x00026600 LoadLibraryExW <--
+  0x0002D470 DeleteFileW
+  0x00049FA0 GetTempPath2W
+  0x0004A2F0 GetTempPathW
+  0x0006A080 BasepAdjustObjectAttributesForPrivateNamespace
+  0x0007E360 DelayLoadFailureHook
+  0x00081C80 LoadLibraryW <--
+  0x00083410 LoadLibraryA <--
+  0x0008A580 FreeResource
+  0x00092C80 WerpNotifyUseStringResource
+  0x00093D70 LoadAppInitDlls
+  0x00093DC0 _amsg_exit
+  0x000B8190 _purecall
+  0x0010BDD0 DebugBreak
+  0x001465F0 CtrlRoutine
+  0x0015B5F0 UnhandledExceptionFilter
+
+callable:12983 exported:60 interesting:8
+```
+
 Here is the program to be compiled, written in cpp :
 
 ```cpp
