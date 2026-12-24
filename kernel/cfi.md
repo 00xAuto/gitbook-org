@@ -810,11 +810,9 @@ static bool IsInteresting(const std::string& name) {
 
 The output prints every callable exported function grouped by module, with the total counts at the end.
 
-### Result and the code :
+### Result and the code (Windows 10 1909) :
 
 Here is how the final look after running the program :
-
-Windows 10 1909 : 
 
 ```powershell
 C:\Users\admin\Desktop>harness.exe
@@ -906,7 +904,9 @@ callable:24279 exported:243 interesting:14
 
 <img width="653" height="352" alt="image" src="https://github.com/user-attachments/assets/0d3918b9-8abe-4cb6-b7f7-921a2ce27b5a" />
 
-### List of allowed functions for the 26H2 update (you can also find for all the other versions and build. I will only include kernel32, kernelbase and ntdll) :
+### Windows 11 26H2 
+
+Only showing kernel32.dll, kernelbase.dll and ntdll.dll
 
 ```powershell
 PS C:\Users\admin\Desktop> .\harness.exe
