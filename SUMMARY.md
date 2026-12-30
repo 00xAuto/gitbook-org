@@ -6,6 +6,7 @@
 
 * [WOB (Work-On-Behalf) Investigation](kernel/wob.md)
 * [CFI Mitigations: Can we find valid function calls ?](kernel/cfi.md)
+* [CDS Internals: The Display Broker & ChangeDisplaySettings](kernel/cds.md)
 
 ## Undocumented Functions/Information
 
