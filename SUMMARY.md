@@ -11,6 +11,10 @@
 ## Undocumented Functions/Information
 
 * [NtManageWobTicket](kernel/NtManageWobTicket.md)
+* [DrvChangeDisplaySettingsPreValidate](kernel/DrvChangeDisplaySettingsPreValidate.md)
+* [xxxUserChangeDisplaySettings](kernel/xxxUserChangeDisplaySettings.md)
+* [xxxUserChangeDisplaySettingsInternal](kernel/xxxUserChangeDisplaySettingsInternal.md)
+* [NtUserChangeDisplaySettings](kernel/NtUserChangeDisplaySettings.md)
 * [CFG Valid functions for 26H2](kernel/builds.md)
   
 ## Browser Exploitation
